@@ -16,8 +16,7 @@ namespace green_interfaces
 
     public interface ICookable
     {
-        // void Cook();
-        public string GetCookingSuggestion()
+       public string GetCookingSuggestion()
         {
             return "Dieses Gemüse eignet sich gut zum Kochen!";
         }
@@ -25,7 +24,7 @@ namespace green_interfaces
 
     public interface IWoodProducer
     {
-        // void ProduceWood();
+
         public string GetWoodUsage()
         {
             return "Dieses Holz eignet sich gut für Möbel!";
