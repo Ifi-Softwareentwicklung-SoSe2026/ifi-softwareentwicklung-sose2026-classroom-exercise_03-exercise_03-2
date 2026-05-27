@@ -10,4 +10,8 @@ public abstract class Plants
         Name = name;
         Age = age;
     }
+
+    public string GetDescription() {
+        return $"Pflanze: {Name}, Alter: {Age}";
+    }
 }

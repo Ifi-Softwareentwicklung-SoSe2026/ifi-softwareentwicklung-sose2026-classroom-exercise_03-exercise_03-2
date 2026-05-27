@@ -8,4 +8,9 @@ public class Pumpkin : Plants, ICookable
     {
         Console.WriteLine("yummy");
     }
+
+    public string GetCookingSuggestion()
+    {
+        return "Hmh lecker kürbissuppi";
+    }
 }

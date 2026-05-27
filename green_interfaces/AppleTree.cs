@@ -13,4 +13,16 @@ public class AppleTree : Plants, ICookable, IWoodProducer
     {
         Console.WriteLine("chop chop");
     }
+
+    public string GetCookingSuggestion()
+    {
+
+        return "hm lecker apfelmuuuuus";
+    }
+
+
+    public string GetWoodUsage()
+    {
+        return "hacki hacki und dann machen wir was tolles draus";
+    }
 }
