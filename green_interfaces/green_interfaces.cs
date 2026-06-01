@@ -16,19 +16,13 @@ namespace green_interfaces
 
     public interface ICookable
     {
-       public string GetCookingSuggestion()
-        {
-            return "Dieses Gemüse eignet sich gut zum Kochen!";
-        }
+       public string GetCookingSuggestion();
     }
 
     public interface IWoodProducer
     {
 
-        public string GetWoodUsage()
-        {
-            return "Dieses Holz eignet sich gut für Möbel!";
-        }
+        public string GetWoodUsage();
     }
 
     public class AppleTree : Plants, IWoodProducer
@@ -38,6 +32,10 @@ namespace green_interfaces
             Name = name;
             this.ageInYears = ageInYears;
         }
+        public string GetWoodUsage()
+        {
+            return "Das Holz eignet sich gut für Möbel und Brennholz.";
+        }
     }
     public class Pumpkin : Plants, ICookable
     {
@@ -45,6 +43,10 @@ namespace green_interfaces
         {
             Name = name;
             this.ageInYears = ageInYears;
+        }
+        public string GetCookingSuggestion()
+        {
+            return "Ideal für Kürbissuppe oder Kürbisbrot!";
         }
         
     }
@@ -55,6 +57,14 @@ namespace green_interfaces
         {
             Name = name;
             this.ageInYears = ageInYears;
+        }
+        public string GetWoodUsage()
+        {
+            return "Das Holz eignet sich gut für Möbel und Brennholz.";
+        }
+        public string GetCookingSuggestion()
+        {
+            return "Chestnuts sind ideal für Kekse und andere Backwaren!";
         }
     }
 
